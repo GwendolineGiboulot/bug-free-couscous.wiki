@@ -13,3 +13,9 @@ texte de base
 * truc truc truc
 
 [un lien](https://github.com/ValentinGiboulot/bug-free-couscous)
+
+'''java
+public static void hello(){
+// on peut mettre du code
+}
+'''
