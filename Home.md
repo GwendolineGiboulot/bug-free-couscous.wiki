@@ -14,8 +14,8 @@ texte de base
 
 [un lien](https://github.com/ValentinGiboulot/bug-free-couscous)
 
-"""java
+```java
 public static void hello(){
 // on peut mettre du code
 }
-"""
+```
